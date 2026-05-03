@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مؤمن خالد - هندسة أنظمة حاسوب وأمن معلومات</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f4f8;
+            color: #1e293b;
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        /* البطاقة الرئيسية */
+        .card {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+            padding: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        /* الرأس */
+        .header {
+            text-align: center;
+            border-bottom: 3px solid #3b82f6;
+            padding-bottom: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .name {
+            font-size: 2.2rem;
+            color: #1e3a8a;
+            margin-bottom: 0.5rem;
+        }
+
+        .title {
+            font-size: 1.2rem;
+            color: #3b82f6;
+            font-weight: 500;
+        }
+
+        .university-id {
+            font-size: 1rem;
+            color: #475569;
+            margin-top: 0.5rem;
+            background: #f1f5f9;
+            display: inline-block;
+            padding: 0.2rem 1rem;
+            border-radius: 30px;
+        }
+
+        /* الأقسام */
+        .section {
+            margin-bottom: 2rem;
+        }
+
+        .section-title {
+            font-size: 1.5rem;
+            color: #1e3a8a;
+            border-right: 4px solid #3b82f6;
+            padding-right: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        /* الخدمات - شبكة */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .service-card {
+            background: #f8fafc;
+            border-radius: 12px;
+            padding: 1rem;
+            border: 1px solid #e2e8f0;
+            transition: transform 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .service-title {
+            font-weight: bold;
+            color: #3b82f6;
+            margin-bottom: 0.5rem;
+        }
+
+        /* المهارات */
+        .skill {
+            margin-bottom: 1rem;
+        }
+        .skill-name {
+            font-weight: bold;
+            margin-bottom: 0.25rem;
+        }
+        .skill-bar-bg {
+            background: #e2e8f0;
+            border-radius: 10px;
+            padding: 0.2rem;
+        }
+        .skill-bar-fill {
+            background: #3b82f6;
+            border-radius: 10px;
+            padding: 0.2rem 0.5rem;
+            color: white;
+            font-size: 0.8rem;
+        }
+
+        /* جهات الاتصال */
+        .contact-links {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-top: 1rem;
+        }
+
+        .contact-btn {
+            background: #1e293b;
+            color: white;
+            padding: 0.5rem 1.5rem;
+            border-radius: 30px;
+            text-decoration: none;
+            transition: background 0.3s;
+            display: inline-block;
+        }
+
+        .contact-btn:hover {
+            background: #3b82f6;
+        }
+
+        /* تذييل الصفحة */
+        .footer {
+            text-align: center;
+            padding: 1rem;
+            color: #64748b;
+            font-size: 0.875rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- بطاقة السيرة الذاتية -->
+        <div class="card">
+            <div class="header">
+                <div class="name">مؤمن خالد علي فرج الله</div>
+                <div class="title">مهندس أنظمة حاسوب وأمن معلومات</div>
+                <div class="university-id">📘 الرقم الجامعي: 0162012515367</div>
+            </div>
+            <div class="section">
+                <div class="section-title">من أنا</div>
+                <p>مهندس أنظمة حاسوب متخصص في أمن المعلومات. أمتلك شغفاً بحماية البيانات، تحليل الثغرات، وتأمين البنية التحتية التقنية. أسعى لتطوير حلول أمنية مبتكرة لحماية الأصول الرقمية وضمان استمرارية الأعمال.</p>
+            </div>
+        </div>
+
+        <!-- بطاقة الخدمات التي أقدمها -->
+        <div class="card">
+            <div class="section-title">الخدمات التي أقدمها</div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-title">🛡️ اختبار الاختراق (Penetration Testing)</div>
+                    <div>تقييم أمني شامل للأنظمة والتطبيقات لاكتشاف الثغرات قبل استغلالها.</div>
+                </div>
+                <div class="service-card">
+                    <div class="service-title">🔐 تصميم أنظمة آمنة</div>
+                    <div>بناء أنظمة حاسوب معتمدة على مبادس الأمان منذ التصميم، وتطبيق أفضل الممارسات (Secure SDLC).</div>
+                </div>
+                <div class="service-card">
+                    <div class="service-title">📡 تحليل وحماية الشبكات</div>
+                    <div>مراقبة حركة البيانات، كشف الهجمات، وتطبيق جدران الحماية وأنظمة كشف التسلل (IDS/IPS).</div>
+                </div>
+                <div class="service-card">
+                    <div class="service-title">📜 استشارات أمنية وحوكمة</div>
+                    <div>مساعدة المؤسسات في تطبيق معايير الأمن مثل ISO 27001 وتقييم المخاطر.</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- بطاقة المهارات التقنية -->
+        <div class="card">
+            <div class="section-title">المهارات التقنية</div>
+            <div class="skill">
+                <div class="skill-name">أمن الشبكات والحماية</div>
+                <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 90%;">متقدم</div></div>
+            </div>
+            <div class="skill">
+                <div class="skill-name">اختبار الاختراق (Kali Linux, Metasploit)</div>
+                <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 85%;">متقدم</div></div>
+            </div>
+            <div class="skill">
+                <div class="skill-name">برمجة بايثون وأتمتة المهام</div>
+                <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 80%;">متقدم</div></div>
+            </div>
+            <div class="skill">
+                <div class="skill-name">تحليل الثغرات وإدارة التصحيحات</div>
+                <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 85%;">متقدم</div></div>
+            </div>
+            <div class="skill">
+                <div class="skill-name">Linux / Windows Server Hardening</div>
+                <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 85%;">متقدم</div></div>
+            </div>
+        </div>
+
+        <!-- بطاقة التعليم والشهادات -->
+        <div class="card">
+            <div class="section-title">التعليم والشهادات</div>
+            <ul style="margin-right: 1.5rem; margin-bottom: 1rem;">
+                <li>🎓 بكالوريوس هندسة أنظمة حاسوب - تخصص أمن معلومات (قيد الدراسة / خريج)</li>
+                <li>📜 شهادة CompTIA Security+ (قيد التحضير / مكتسبة)</li>
+                <li>📜 دورة متقدمة في Ethical Hacking من (اسم الجهة)</li>
+                <li>🔐 شهادة CISSP Associate (اختياري)</li>
+            </ul>
+        </div>
+
+        <!-- بطاقة التواصل -->
+        <div class="card">
+            <div class="section-title">تواصل معي</div>
+            <div class="contact-links">
+                <a href="https://github.com/momenkhaled" class="contact-btn" target="_blank">GitHub</a>
+                <a href="https://linkedin.com/in/momenkhaled" class="contact-btn" target="_blank">LinkedIn</a>
+                <a href="mailto:momen.khaled@example.com" class="contact-btn">البريد الإلكتروني</a>
+                <a href="#" class="contact-btn">واتساب</a>
+            </div>
+        </div>
+
+        <div class="footer">
+            © 2026 مؤمن خالد علي فرج الله - جميع الحقوق محفوظة
+        </div>
+    </div>
+</body>
+</html>
